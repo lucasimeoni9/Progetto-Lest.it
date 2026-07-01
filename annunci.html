@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Annunci</title>
+    <!-- cdn bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- cdn google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <!-- il mio css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- inizio navbar -->
+
+    <nav id="navbar" class="navbar navbar-expand-lg sticky-top bg-s text-p">
+        <div class="container-fluid">
+
+            <div class="d-flex justify-content-between mx-2 divLogo align-items-center">
+                <img class="logo w-100" src="./media/glassesOrange.png" alt="">
+                <h3 class="m-0">Lest.it</h3>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse px-md-5" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                     <li class="nav-item">
+                        <a class="text-p nav-link" aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="text-p nav-link" aria-current="page" href="#">Collezioni</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="text-p nav-link" href="#">Novitá</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="text-p nav-link" href="#">Contatti</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- fine navbar -->
+
+   
+
+    <!--Header  -->
+    <header class="container-fluid">
+        <div class="row">
+            <div class="col-12 text-center my-5">
+                <h1 class="titleCollection">LA NOSTRA COLLEZIONE</h1>
+            </div>
+        </div>
+    </header>
+    <!-- FINE HEADER -->
+
+
+    <main>
+
+        <section class="container">
+            <div class="row">
+                <!-- filtri -->
+                <div class="col-12 col-md-4">
+                    <h3>FILTRI:</h3>
+                    <div class="accordion" id="accordionExample">
+                        <!-- FILTRI CATEGORIA -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    CATEGORIA
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                <div id="categoriesWrapper"  class="accordion-body">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="category" id="all" checked>
+                                        <label class="form-check-label" for="all">
+                                        Tutti i prodotti
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FILTRI PREZZO -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    PREZZO
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <input id="priceInput" type="range" class="w-100">
+                                    <p id="priceNumber">0</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FILTRI PAROLA -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    PAROLA
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <input type="text" class="form-control" name="wordInput" id="wordInput">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- card -->
+                <div class="col-12 col-md-8">
+                    <div class="container-fluid">
+                        <div id="cardWrapper" class="row ">
+                            
+    
+                                <!-- CARD DINAMICHE CON JAVASCRIPT -->
+    
+                           
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        
+    </main>
+
+
+    
+
+
+    <!-- inizio footer -->
+
+    <footer class="bg-footer mt-5">
+        <div class="container">
+            <div class="row justify-content-around">
+                <div class="col-12 col-md-6 p-4">
+                    <h3 class="text-s">Lest.it</h3>
+                    <p class="pContatti"><span>&copy;</span> Diritti risrvati a LucaSime</p>
+                </div>
+                <div class="col-12 col-md-5 p-4  d-flex align-items-center">
+                    <ul class="footerLinks d-flex justify-content-around w-100">
+                        <a class="linkContatti p-1 insta" href="https://www.instagram.com/" target="_blank">Instagram</a>
+                        <a class="linkContatti p-1 youtube" href="https://www.youtube.com/" target="_blank">Youtube</a>
+                        <a class="linkContatti p-1 amazon" href="https://www.amazon.it/" target="_blank">Amazon</a>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- fine footer -->
+
+
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="annunci.js"></script>
+</body>
+
+</html>

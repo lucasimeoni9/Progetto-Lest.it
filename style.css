@@ -1,0 +1,227 @@
+:root {
+  --primary:   #0F0F0F;      
+  --secondary: #F8F8F8;      
+  --accent:    rgb(217, 138, 35);      
+}
+
+
+
+.bg-p{
+    background-color: var(--primary);
+}
+
+.bg-s{
+    background-color: var(--secondary);
+}
+
+.bg-a{
+    background-color: var(--accent);
+}
+
+.text-a{
+    color: var(--accent)!important;
+}
+
+.text-p{
+    color: var(--primary)!important;
+}
+
+.text-s{
+    color: var(--secondary)!important;
+}
+
+
+/* font */
+body{
+    font-family: "Lato", sans-serif;
+    color: var(--primary);
+    background: var(--secondary);
+}
+
+h1,h2,h3,h4,h5,.h1,.h2,.h3,.h4,.h5{
+    font-family: "Playfair Display", serif;
+    color: var(--primary);
+}
+
+/* navbar */
+
+.navbar{
+    transition: 0.5s;
+}
+
+.divLogo{
+    width: 167px;
+}
+
+.logo{
+    width: 50px !important;
+    height: auto !important;
+}
+
+
+
+/* sezione hero */
+
+.btn {
+    background: var(--accent);
+    color: var(--secondary);
+    border: 2px solid var(--primary);
+    width: 110px;
+    box-shadow: 2px 2px 5px 2px var(--primary);
+}
+
+.btn:hover{
+    background-color: var(--primary);
+    border: 2px solid var(--accent);
+    color: var(--secondary);
+
+
+}
+
+#hero{
+    height: 70vh;
+    background-image: linear-gradient( #0f0f0fec, #0f0f0f9b), url('./media/handbag.jpg') ;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.textHero{
+    font-size: clamp(3rem, 8vw, 10rem);
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+/* sezione card */
+
+div.card{
+    transition: transform 0.7s ease;
+    overflow: hidden;
+}
+
+div.card:hover {
+    transform: scale(1.07) !important;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+div.cardAnnunci:hover{
+    border:2px solid var(--accent)
+}
+
+/* SEZIONE NUMERI  */
+.bg-numeri{
+    background: linear-gradient(#0f0f0fe0, #0f0f0fdc ), url("./media/handbag.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+/* sezione bento */
+
+.bento {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid var(--primary);
+    color: var(--secondary);
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    background-size: cover;
+    transition: transform 0.3s ease;
+}
+
+.bento-grid-container {
+    height: 500px; 
+}
+
+.bento-half {
+    height: calc(50% - 8px); 
+}
+
+.bento-bg-1, .bento-bg-2, .bento-bg-3, .bento-bg-4 {
+    background-image: linear-gradient(rgba(15, 15, 15, 0.9), rgba(15, 15, 15, 0.6));
+}
+
+.bento-bg-1 {
+     background-image: linear-gradient(rgba(15, 15, 15, 0.9), rgba(15, 15, 15, 0.6)), url('./media/orologio.webp'); 
+    }
+.bento-bg-2 {
+    background-image: linear-gradient(rgba(15, 15, 15, 0.9), rgba(15, 15, 15, 0.6)), url('./media/handbag.jpg'); }
+.bento-bg-3 {
+    background-image: linear-gradient(rgba(15, 15, 15, 0.9), rgba(15, 15, 15, 0.6)), url('./media/asian.webp'); }
+.bento-bg-4 {
+    background-image: linear-gradient(rgba(15, 15, 15, 0.9), rgba(15, 15, 15, 0.6)), url('./media/glasses.webp'); }
+ 
+
+
+
+    /* FOOTER  */
+.bg-footer{
+    background: linear-gradient(#0f0f0fdd, #0f0f0fe7 ), url("./media/handbag.jpg");
+    background-size: cover;
+}
+
+.pContatti{
+    color: var(--secondary);
+    border-bottom: 2px solid var(--secondary);
+    display: inline;
+}
+
+.linkContatti{
+    color: var(--secondary);
+    text-decoration: none;
+    display: flex;
+}
+
+.insta::before{
+    content:"";
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-image: url(./media/instagram-brands-solid-full.svg);
+}
+
+.youtube::before{
+    content:"";
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-image: url(./media/youtube-brands-solid-full.svg)
+}
+
+.amazon::before{
+    content:"";
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-image: url(./media/amazon-brands-solid-full.svg)
+}
+
+/* CSS PAGINA ANNUNCI */
+
+/* titolo collezione */
+.titleCollection{
+    font-size:clamp(2rem, 5vw, 5rem) ;
+}
+
+/* pulsanti filtro */
+.accordion-button ,.accordion-body{
+    background-color: var(--accent);
+    color: var(--primary);
+}
+
+.accordion-button:not(.collapsed){
+    background-color: var(--accent);
+    box-shadow: none;
+}
+
+.accordion-button:focus{
+    box-shadow: none;
+}
+.form-check-input:checked {
+    background-color: var(--primary);
+    border-color: var(--accent);
+}
